@@ -165,17 +165,19 @@ public class Battleship {
 
             if (playerTurn(computerBoard)) {
                 computerShipsLeft--;
-                playerShots++;
-            } else if (computerShipsLeft == 0) {
+            }
+            playerShots++;
+            if (computerShipsLeft == 0) {
                 System.out.println("You win!");
                 break;
             }
 
-            if (computerTurn(playerBoard)){
+            if (computerTurn(playerBoard)) {
                 playerShipsLeft--;
-                computerShots++;
-            } else if (playerShipsLeft == 0) {
-                System.out.println("Computer win!");
+            }
+            computerShots++;
+            if (playerShipsLeft == 0) {
+                System.out.println("Computer wins!");
                 break;
             }
         }
